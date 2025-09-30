@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Club de Lectura de Ensayo 📚</title>
+<script>
+    const ensayos = [{"titulo": "El infinito en un junco: La invención de los libros en el mundo antiguo (2019)", "autor": "Irene Vallejo", "resena": "Un viaje fascinante por la historia del libro, la figura del lector, y el esfuerzo de bibliotecarios y copistas por preservar el conocimiento a lo largo de los siglos.", "etiquetas": ["Historia del Libro", "Cultura", "Literatura", "Reflexión."]}, {"titulo": "La sociedad del cansancio (2012)", "autor": "Byung-Chul Han", "resena": "Crítica a la modernidad tardía, argumentando que la sociedad se ha transformado de una disciplina externa a una de rendimiento y autoexplotación, generando depresión y agotamiento.", "etiquetas": ["Filosofía", "Crítica Social", "Sociedad", "Modernidad."]}, {"titulo": "Anatomía de un instante (2009)", "autor": "Javier Cercas", "resena": "Reconstrucción periodística y literaria del golpe de Estado del 23-F en España, centrándose en el acto de coraje de los tres políticos que permanecieron en sus escaños.", "etiquetas": ["Historia", "Política", "Memoria", "Periodismo."]}, {"titulo": "Una historia de la lectura (2004)", "autor": "Alberto Manguel", "resena": "Un recorrido histórico y personal sobre la relación humana con la lectura, desde las formas antiguas hasta las modernas, y cómo el acto de leer nos ha definido culturalmente.", "etiquetas": ["Historia del Libro", "Cultura", "Literatura", "Reflexión."]}, {"titulo": "El insomnio de Bolívar: Cuatro ejercicios de imaginación política (2009)", "autor": "Jorge Volpi", "resena": "Cuatro ensayos críticos sobre el presente y el futuro de América Latina. Cuestiona los mitos fundacionales y la retórica populista, proponiendo una mirada lúcida sobre la identidad continental.", "etiquetas": ["Política", "Identidad Latinoamericana", "Historia", "Sociedad."]}, {"titulo": "Feminismo para principiantes (2003)", "autor": "Nuria Varela", "resena": "Introducción didáctica y esencial a la teoría feminista, recorriendo sus olas históricas, conceptos clave y la lucha por la igualdad de género en la sociedad.", "etiquetas": ["Género", "Feminismo", "Sociedad", "Política", "Educación."]}, {"titulo": "Mal de escuela (2007)", "autor": "Daniel Pennac", "resena": "Ensayo autobiográfico y pedagógico sobre el fracaso escolar desde la doble perspectiva del \"mal alumno\" y del profesor, defendiendo una educación basada en la dignidad.", "etiquetas": ["Educación", "Autobiografía", "Reflexión", "Literatura."]}, {"titulo": "La utilidad de lo inútil (2013)", "autor": "Nuccio Ordine", "resena": "Manifiesto en defensa de los saberes humanísticos (literatura, filosofía, arte) que, al ser \"inútiles\" económicamente, resultan ser vitales para el espíritu y la dignidad humana.", "etiquetas": ["Filosofía", "Cultura", "Educación", "Reflexión."]}, {"titulo": "Cuentos chinos: El engaño y la promesa de América Latina (2005)", "autor": "Andrés Oppenheimer", "resena": "Análisis comparativo de los factores de éxito de los países asiáticos (China, India) frente a América Latina, examinando el papel de la educación y la innovación en el desarrollo.", "etiquetas": ["Periodismo", "Economía", "Sociedad", "Política."]}, {"titulo": "Homo Deus: Breve historia del mañana (2016)", "autor": "Yuval Noah Harari", "resena": "Especulación sobre el futuro de la humanidad, planteando que los nuevos objetivos serán la inmortalidad, la felicidad y la divinidad, con el riesgo del 'dataísmo' como nueva religión.", "etiquetas": ["Historia", "Futuro", "Tecnología", "Ciencia", "Sociedad."]}, {"titulo": "La mirada del sordo (2019)", "autor": "Piedad Bonnett", "resena": "Crónica íntima sobre el dolor, la salud mental y el suicidio de su hijo. Una reflexión conmovedora sobre el duelo y la relación de la escritura con el trauma personal.", "etiquetas": ["Autobiografía", "Duelo", "Literatura", "Identidad", "Reflexión."]}, {"titulo": "El monarca de las sombras (2017)", "autor": "Fernando Savater", "resena": "Defensa de la filosofía como herramienta esencial para el cuestionamiento crítico, la formación ciudadana y la lucha contra el dogmatismo en la vida moderna.", "etiquetas": ["Filosofía", "Educación", "Cultura", "Reflexión."]}, {"titulo": "Biografía del silencio: Breve ensayo sobre meditación (2012)", "autor": "Pablo d'Ors", "resena": "Una invitación a la meditación y el camino interior. Explora el valor del silencio, la quietud y la conexión espiritual en un mundo saturado de ruido y estímulos.", "etiquetas": ["Espiritualidad", "Meditación", "Filosofía", "Reflexión", "Identidad."]}, {"titulo": "La trinchera infinita (2020)", "autor": "David Trueba", "resena": "Reflexión sobre los miedos contemporáneos y la Guerra Civil Española, a través de la figura del \"topo\" y su encierro forzado, vinculando la historia personal con la colectiva.", "etiquetas": ["Memoria", "Historia", "Crítica Social", "Política."]}, {"titulo": "Los rendidos: Sobre el perdón (2015)", "autor": "José Carlos Agüero", "resena": "Testimonio de un peruano, hijo de militantes de Sendero Luminoso. Reflexiona sobre la violencia política, la culpa heredada, la memoria y la posibilidad de alcanzar el perdón.", "etiquetas": ["Memoria", "Violencia Política", "Historia", "Identidad", "Política."]}, {"titulo": "La palabra ambigua (2023)", "autor": "David Jiménez Torres", "resena": "Un análisis sobre la figura del intelectual en la sociedad contemporánea y el uso del lenguaje en el debate público, cuestionando el papel de las élites mediáticas.", "etiquetas": ["Crítica Social", "Lenguaje", "Sociedad", "Política", "Cultura", "Reflexión."]}, {"titulo": "El cerebro que cura (2019)", "autor": "Nazareth Castellanos", "resena": "Basándose en la neurociencia, explica la conexión profunda entre el cerebro y el cuerpo, detallando cómo la atención, las emociones y la postura influyen en la salud mental y física.", "etiquetas": ["Ciencia", "Neurociencia", "Salud", "Reflexión", "Tecnología."]}, {"titulo": "La dictadura del éxito (2019)", "autor": "Manuel Castells", "resena": "Aborda el concepto de éxito en la sociedad digital. Analiza cómo la presión por la visibilidad y el triunfo individual en redes sociales se convierte en una nueva forma de control social.", "etiquetas": ["Sociología", "Crítica Social", "Sociedad", "Tecnología", "Modernidad."]}, {"titulo": "Los niños perdidos: Un ensayo en 40 preguntas (2016)", "autor": "Valeria Luiselli", "resena": "Crónica y ensayo sobre la crisis migratoria de los niños centroamericanos no acompañados en la frontera de Estados Unidos, combinando testimonio y análisis burocrático.", "etiquetas": ["Periodismo", "Inmigración", "Política", "Sociedad", "Derechos Humanos."]}, {"titulo": "El puño invisible: Arte, vanguardias y política (2014)", "autor": "Carlos Granés", "resena": "Un recorrido por la relación simbiótica y conflictiva entre las vanguardias artísticas del siglo XX y los movimientos políticos, explorando cómo el arte influyó en la transformación social.", "etiquetas": ["Arte", "Política", "Historia", "Cultura", "Crítica."]}, {"titulo": "Contra Amazon: Siete razones para el fin de la lectura (2020)", "autor": "Jorge Carrión", "resena": "Ensayo que critica el monopolio de Amazon y su impacto en la industria del libro y la cultura de la lectura, siendo un alegato a favor de las librerías independientes.", "etiquetas": ["Cultura", "Tecnología", "Economía", "Crítica", "Sociedad."]}, {"titulo": "La dictadura de la transparencia (2013)", "autor": "Byung-Chul Han", "resena": "Crítica a la obsesión moderna por la transparencia total. Argumenta que esta demanda anula la esfera privada, destruye la confianza y conduce a una sociedad de la vigilancia.", "etiquetas": ["Filosofía", "Crítica Social", "Tecnología", "Sociedad."]}, {"titulo": "La forma en que fuimos (2020)", "autor": "Patricio Pron", "resena": "Meditación sobre la memoria, la herencia política y la identidad en la Argentina post-dictatorial. El autor explora cómo los silencios familiares y la historia colectiva se entrelazan.", "etiquetas": ["Memoria", "Identidad", "Historia", "Literatura", "Reflexión."]}, {"titulo": "Elogio de la fragilidad (2020)", "autor": "Anne Dufourmantelle", "resena": "Revalorización de la vulnerabilidad y la debilidad no como carencias, sino como condiciones esenciales del ser humano y fuentes de compasión y conexión en la vida psíquica.", "etiquetas": ["Filosofía", "Reflexión", "Identidad", "Espiritualidad."]}, {"titulo": "La compasión difícil (2019)", "autor": "Chantal Maillard", "resena": "Colección de textos que profundizan en el dolor, la ética, la compasión y la condición humana. La autora explora los límites del cuerpo y la conciencia con lucidez poética.", "etiquetas": ["Filosofía", "Ética", "Reflexión", "Identidad", "Literatura."]}, {"titulo": "El tiempo regalado: Ensayo sobre la maternidad (2014)", "autor": "Andrea Jeftanovic", "resena": "Ensayo que aborda la compleja relación entre maternidad y escritura en la sociedad contemporánea, examinando cómo la experiencia de ser madre reconfigura la identidad femenina.", "etiquetas": ["Género", "Autobiografía", "Literatura", "Identidad", "Reflexión."]}, {"titulo": "El hambre (2014)", "autor": "Martín Caparrós", "resena": "Extenso reportaje-ensayo sobre la hambruna global. El autor documenta el drama de la escasez a través de viajes a diversas regiones, analizando sus causas políticas y económicas.", "etiquetas": ["Periodismo", "Crítica Social", "Sociedad", "Economía", "Política."]}, {"titulo": "Manual para mujeres de la limpieza (2015)", "autor": "Lucía Berlín", "resena": "Recopilación de cuentos con un fuerte componente autobiográfico. Retrato crudo y honesto de la vida, el trabajo precario, el alcoholismo y la identidad femenina.", "etiquetas": ["Autobiografía", "Género", "Literatura", "Identidad", "Reflexión."]}, {"titulo": "El arte de la mentira política (2018)", "autor": "José Antonio Marina", "resena": "Analiza las tácticas de manipulación y engaño utilizadas en el discurso político contemporáneo. Examina la ética pública y el impacto de la posverdad en la democracia.", "etiquetas": ["Política", "Crítica Social", "Ética", "Filosofía", "Sociedad."]}, {"titulo": "Las genealogías: Una historia intelectual (2011)", "autor": "Beatriz Sarlo", "resena": "Examen de la formación de las ideas y los debates intelectuales en América Latina, cuestionando la noción de \"generación\" y cómo las figuras clave forjaron el pensamiento moderno.", "etiquetas": ["Historia", "Cultura", "Literatura", "Identidad."]}, {"titulo": "La máquina de pensar en Gladys (2018)", "autor": "Margo Glantz", "resena": "Serie de ensayos breves y crónicas que exploran temas como la vejez, el cuerpo, la memoria y la cultura digital. La autora utiliza una voz singular y crítica.", "etiquetas": ["Autobiografía", "Tecnología", "Literatura", "Identidad", "Reflexión."]}, {"titulo": "Testo Yonqui: Sexo, drogas y biopolítica (2008)", "autor": "Paul B. Preciado", "resena": "Ensayo fundamental sobre la política del cuerpo. Analiza la testosterona, la pornografía y los fármacos como tecnologías que construyen la identidad sexual bajo el capitalismo.", "etiquetas": ["Género", "Filosofía", "Cuerpo", "Crítica", "Identidad."]}, {"titulo": "El fin del Homo sovieticus: La utopía terminó (2013)", "autor": "Svetlana Alexiévich", "resena": "Recopilación de testimonios sobre el colapso de la Unión Soviética. Muestra el trauma, la desorientación y la nostalgia de quienes vivieron la transición del comunismo.", "etiquetas": ["Periodismo", "Historia", "Memoria", "Sociedad."]}, {"titulo": "La edad del pánico (2017)", "autor": "Leila Guerriero", "resena": "Colección de crónicas y ensayos que abordan la cultura, el periodismo y los temas sociales contemporáneos. Reflexiona sobre el miedo, la violencia y el papel del narrador.", "etiquetas": ["Periodismo", "Crítica Social", "Sociedad", "Literatura."]}, {"titulo": "Un apartamento en Urano: Crónicas del cruce (2019)", "autor": "Paul B. Preciado", "resena": "Crónicas personales y políticas sobre el cuerpo, la identidad, la transformación de género y la vida en la Europa contemporánea. Es un diario de su propia transición.", "etiquetas": ["Género", "Autobiografía", "Identidad", "Crítica", "Filosofía."]}, {"titulo": "La invención del pasado: Memoria, historia y política (2017)", "autor": "Tzvetan Todorov", "resena": "Reflexión sobre el abuso de la memoria histórica en la política actual. Distingue entre el uso legítimo del pasado para la justicia y su manipulación política.", "etiquetas": ["Historia", "Memoria", "Política", "Reflexión."]}, {"titulo": "Diccionario de la guerra, la paz y la memoria (2014)", "autor": "Reyes Mate", "resena": "Compendio de entradas que analizan filosófica y éticamente los conceptos clave que rodean el conflicto armado y la construcción de la paz, con énfasis en la memoria de las víctimas.", "etiquetas": ["Filosofía", "Ética", "Memoria", "Política", "Reflexión."]}, {"titulo": "El mal menor: Memorias del narco (2012)", "autor": "Sergio González Rodríguez", "resena": "Ensayo de periodismo de investigación sobre la violencia del narcotráfico en México. Documenta el horror, la corrupción y la impunidad, como testimonio de una crisis nacional.", "etiquetas": ["Periodismo", "Violencia", "Sociedad", "Política", "Crítica."]}, {"titulo": "Literatura y nación en el siglo XXI (2016)", "autor": "Gonzalo Navajas", "resena": "Reflexión sobre la relación entre la producción literaria y el concepto de nación en la era global. Analiza cómo la narrativa moderna responde a la crisis de identidad nacional.", "etiquetas": ["Literatura", "Cultura", "Identidad", "Reflexión."]}, {"titulo": "Matar a Platón (2004)", "autor": "Chantal Maillard", "resena": "Un diario filosófico que se pregunta sobre la vida, el cuerpo, la muerte y el conocimiento. Es una meditación íntima que cuestiona las bases del pensamiento occidental.", "etiquetas": ["Filosofía", "Autobiografía", "Literatura", "Reflexión."]}, {"titulo": "Breve historia de los judíos en España (2023)", "autor": "Slavoj Žižek", "resena": "Serie de reflexiones urgentes sobre la crisis del COVID-19. Analiza la respuesta política, social y filosófica global, cuestionando el futuro del capitalismo y la solidaridad.", "etiquetas": ["Filosofía", "Crítica Social", "Sociedad", "Modernidad."]}, {"titulo": "Contra el fanatismo (2004)", "autor": "Amos Oz", "resena": "Serie de conferencias donde el autor israelí reflexiona sobre el fanatismo en todas sus formas. Propone el diálogo, la imaginación y la ironía como antídotos contra la intolerancia.", "etiquetas": ["Filosofía", "Política", "Ética", "Sociedad", "Reflexión."]}, {"titulo": "La educación que queremos: Reflexiones sobre la reforma educativa (2015)", "autor": "Inés Dussel (ed.)", "resena": "Compilación de ensayos de expertos que analizan los desafíos y las propuestas de reforma para los sistemas educativos en América Latina y España en el siglo XXI.", "etiquetas": ["Educación", "Crítica Social", "Política", "Reflexión."]}, {"titulo": "La nueva razón del mundo: Ensayo sobre la sociedad neoliberal (2010)", "autor": "Pierre Dardot y Christian Laval", "resena": "Análisis fundamental sobre el neoliberalismo. Examina su implantación como forma de vida y cómo ha transformado las instituciones, la economía y las subjetividades.", "etiquetas": ["Política", "Economía", "Filosofía", "Crítica", "Sociedad."]}, {"titulo": "El arte de no aburrirse (2018)", "autor": "José María Micó", "resena": "Ensayo que explora el aburrimiento no como un vacío, sino como un motor de la creación, la curiosidad y la introspección. Una defensa de la pausa frente a la hiperproductividad.", "etiquetas": ["Filosofía", "Reflexión", "Cultura", "Identidad."]}, {"titulo": "El libro del porqué: La nueva ciencia de la causa y el efecto (2018)", "autor": "Judea Pearl y Dana Mackenzie", "resena": "Explora la revolución de la inteligencia artificial y la ciencia de la causalidad. Detalla cómo las máquinas pueden empezar a entender el \"porqué\" de las cosas, y no solo el \"qué\".", "etiquetas": ["Ciencia", "Tecnología", "Reflexión", "Modernidad."]}, {"titulo": "Las trampas del pasado: La herencia traumática en España (2021)", "autor": "Santos Juliá", "resena": "Análisis histórico y sociológico sobre cómo la Guerra Civil y la dictadura han condicionado la vida política y social de la España contemporánea, centrándose en el uso político de la memoria.", "etiquetas": ["Historia", "Memoria", "Política", "Sociedad."]}, {"titulo": "Odiseicas: Las mujeres de la Odisea (2020)", "autor": "Carmen Estrada", "resena": "Relectura de la Odisea con perspectiva de género. La autora rescata y analiza a personajes femeninos clave (Penélope, Circe, Nausícaa), ofreciendo una nueva visión de la épica clásica.", "etiquetas": ["Género", "Literatura", "Clásicos", "Reflexión", "Cultura."]}];
+    
+    // Normalizar y obtener solo etiquetas únicas (eliminando duplicados y el punto final)
+    const etiquetasIniciales = ["Arte", "Autobiografía", "Ciencia", "Clásicos", "Crítica", "Crítica Social", "Cuerpo", "Cultura", "Derechos Humanos", "Duelo", "Economía", "Educación", "Espiritualidad", "Feminismo", "Filosofía", "Futuro", "Género", "Historia", "Historia del Libro", "Identidad", "Identidad Latinoamericana", "Inmigración", "Lenguaje", "Literatura", "Meditación", "Memoria", "Modernidad", "Neurociencia", "Periodismo", "Política", "Reflexión", "Salud", "Sociedad", "Sociología", "Tecnología", "Violencia", "Violencia Política", "Ética"];
+    
+    const etiquetasNormalizadas = new Set();
+    etiquetasIniciales.forEach(tag => {
+        const normalizedTag = tag.endsWith('.') ? tag.slice(0, -1) : tag;
+        etiquetasNormalizadas.add(normalizedTag);
+    });
+
+    const etiquetas = Array.from(etiquetasNormalizadas).sort();
+  </script>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
+    body { font-family: 'Inter', sans-serif; }
+    /* Hover de etiqueta más suave */
+    .etiqueta:hover { background-color: #fef2f2; border-color: #fca5a5; } 
+    
+    /* Etiqueta seleccionada con subrayado y texto rojo */
+    .seleccionada { 
+        background-color: #fef2f2; 
+        color: #b91c1c; /* Color de texto rojo */
+        border-color: #dc2626; 
+        border-bottom: 3px solid #dc2626; 
+        font-weight: 600;
+        box-shadow: none; 
+    }
+    
+    /* **Corregido:** Clase de libro normal */
+    .card {
+        transition: all 0.3s; /* Asegura la transición en todos los estados */
+    }
+
+    /* **Corrección y mejora:** Remarcado de la selección final del libro (borde y sombra más fuerte) */
+    .libro-seleccionado {
+        border: 4px solid #3b82f6 !important; /* Borde más grueso y azul */
+        box-shadow: 0 4px 15px rgba(59, 130, 246, 0.5) !important; /* Sombra más pronunciada */
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+<header class="text-center py-8 bg-gray-800 shadow-xl">
+<h1 class="text-4xl font-extrabold text-white">📚 Club de Lectura de Ensayo</h1>
+<p class="text-lg mt-2 text-gray-300">Selecciona tus temas favoritos y descubre ensayos fascinantes ✨</p>
+</header>
+<main class="max-w-6xl mx-auto p-8">
+<section class="bg-white p-6 rounded-xl shadow-lg">
+<h2 class="text-2xl font-bold mb-5 text-gray-800">1. 🧠 Elige al menos 5 etiquetas de tu interés:</h2>
+<div class="flex flex-wrap gap-3 mb-6" id="etiquetas"></div>
+<button class="bg-blue-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-blue-700 transition duration-200 disabled:opacity-50" disabled="" id="mostrarEnsayos">Mostrar Ensayos</button>
+</section>
+<section class="mt-12 hidden bg-white p-6 rounded-xl shadow-lg" id="resultados">
+<h2 class="text-2xl font-bold mb-5 text-gray-800">2. 📖 Elige tres libros de tu interés:</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6" id="listaEnsayos"></div>
+<div class="mt-8 text-center">
+    <button class="bg-green-600 text-white px-8 py-3 rounded-xl font-bold text-lg hover:bg-green-700 transition duration-200 hidden" id="enviarEmail">📩 Enviar mis 3 selecciones</button>
+</div>
+</section>
+</main>
+<footer class="bg-gray-800 text-center py-6 mt-12">
+<button class="bg-blue-800 text-white px-8 py-3 rounded-xl font-bold text-lg hover:bg-blue-700 transition duration-200" onclick="mostrarTodos()">
+    Ver listado completo de Ensayos (48 Libros)
+</button>
+</footer>
+<script>
+    const etiquetasDiv = document.getElementById("etiquetas");
+    const mostrarBtn = document.getElementById("mostrarEnsayos");
+    const resultados = document.getElementById("resultados");
+    const listaEnsayos = document.getElementById("listaEnsayos");
+    const enviarBtn = document.getElementById("enviarEmail"); // Referencia al botón
+
+    let etiquetasSeleccionadas = [];
+    let seleccionFinal = [];
+
+    etiquetas.forEach(et => {
+      const btn = document.createElement("button");
+      // Se añade la clase 'text-gray-700' para el color por defecto y se mantiene 'etiqueta'
+      btn.textContent = et;
+      btn.className = "etiqueta px-4 py-1.5 border border-gray-300 rounded-full bg-white text-sm text-gray-700 shadow-sm transition duration-200";
+      
+      btn.onclick = () => {
+        if (!etiquetasSeleccionadas.includes(et)) {
+          etiquetasSeleccionadas.push(et);
+          btn.classList.add("seleccionada"); 
+          // Corrección: Asegura que el texto cambie a rojo al ser seleccionado.
+          btn.classList.remove("text-gray-700"); 
+          btn.classList.add("text-red-700"); 
+        } else {
+          etiquetasSeleccionadas = etiquetasSeleccionadas.filter(e => e !== et);
+          btn.classList.remove("seleccionada");
+          // Corrección: Devuelve el texto a color gris al deseleccionar.
+          btn.classList.remove("text-red-700"); 
+          btn.classList.add("text-gray-700"); 
+        }
+        mostrarBtn.disabled = etiquetasSeleccionadas.length < 5;
+      };
+      etiquetasDiv.appendChild(btn);
+    });
+
+    mostrarBtn.onclick = () => {
+      resultados.classList.remove("hidden");
+      
+      const sel = etiquetasSeleccionadas.map(t => t.replace('.', ''));
+      let ensayosFiltrados = ensayos.filter(e => e.etiquetas.some(tag => sel.includes(tag.replace('.', '')))); 
+      
+      let librosParaMostrar = ensayosFiltrados.slice(0, 10);
+      
+      if (librosParaMostrar.length < 10) {
+        const ensayosNoFiltrados = ensayos.filter(e => !librosParaMostrar.includes(e));
+        const adicionales = ensayosNoFiltrados.slice(0, 10 - librosParaMostrar.length);
+        librosParaMostrar = librosParaMostrar.concat(adicionales);
+      }
+      
+      mostrarEnsayos(librosParaMostrar);
+      resultados.scrollIntoView({ behavior: 'smooth' });
+    };
+
+    function mostrarEnsayos(lista) {
+      listaEnsayos.innerHTML = "";
+      seleccionFinal = [];
+      // Aseguramos que el botón de enviar esté oculto al recargar la lista
+      enviarBtn.classList.add("hidden"); 
+
+      lista.forEach((e, i) => {
+        const card = document.createElement("div");
+        // Asegúrate de que las tarjetas tengan una clase base 'card' para la transición
+        card.className = "card border border-gray-200 rounded-xl p-5 bg-white shadow-md hover:shadow-xl transition duration-300 cursor-pointer h-full flex flex-col justify-between";
+        card.innerHTML = `<div>
+                          <h3 class='font-bold text-xl mb-2 text-blue-800'>📘 ${e.titulo}</h3>
+                          <p class='text-sm text-gray-600 mb-2 font-semibold'>👤 ${e.autor}</p>
+                          <p class='text-base mb-4 text-gray-700'>📝 ${e.resena}</p>
+                          </div>
+                          <p class='text-xs text-gray-500'>🏷️ ${e.etiquetas.join(" | ")}</p>`;
+        
+        card.onclick = () => {
+          if (seleccionFinal.includes(e)) {
+            seleccionFinal = seleccionFinal.filter(x => x !== e);
+            // Remueve el resaltado al deseleccionar
+            card.classList.remove("libro-seleccionado"); 
+          } else if (seleccionFinal.length < 3) {
+            seleccionFinal.push(e);
+            // Añade el resaltado al seleccionar
+            card.classList.add("libro-seleccionado"); 
+          }
+          // Lógica para mostrar/ocultar el botón de envío
+          enviarBtn.classList.toggle("hidden", seleccionFinal.length !== 3);
+        };
+        listaEnsayos.appendChild(card);
+      });
+    }
+
+    enviarBtn.onclick = () => {
+      const titulos = seleccionFinal.map(e => e.titulo).join("\n- ");
+      const mailto = `mailto:ginesnadal@gmail.com?subject=Selección%20de%20ensayos%20Club%20de%20Lectura&body=Hola%20Ginés,%0Ami%20selección%20de%20tres%20ensayos%20para%20el%20club%20es:%0A%0A- ${encodeURIComponent(titulos)}`;
+      window.location.href = mailto;
+    };
+
+    function mostrarTodos() {
+      resultados.classList.remove("hidden");
+      mostrarEnsayos(ensayos); 
+      resultados.scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
